@@ -51,7 +51,8 @@ Requiere Node.js 20+ instalado.
 ```bash
 cd frontend
 npm install
-ng serve
+ng serve  or npx ng serve
+
 ```
 
 La aplicación estará disponible en `http://localhost:4200`.

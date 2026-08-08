@@ -5,6 +5,11 @@ Base de datos PostgreSQL 16 que almacena los registros de asistencia a eventos m
 ## Tecnología
 
 - PostgreSQL 16 (Alpine Linux)
+Host          │ localhost       │
+│ Puerto        │ 5432            │
+│ Base de datos │ events_db       │
+│ Usuario       │ events_user     │
+│ Contraseña    │ events_password 
 
 ## Esquema
 
