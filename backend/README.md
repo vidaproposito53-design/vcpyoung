@@ -85,7 +85,8 @@ Requiere Java 21 y Maven instalados, y PostgreSQL corriendo en el puerto 5432.
 ```bash
 cd backend
 mvn clean package -DskipTests
-java -jar target/*.jar
+java -jar target/*.jar  or java -jar target\classical-events-backend-1.0.0.jar
+
 ```
 
 ## Flujo de registro
