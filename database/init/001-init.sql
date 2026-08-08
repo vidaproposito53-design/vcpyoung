@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS event_registrations (
+  id BIGSERIAL PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  apellido VARCHAR(100) NOT NULL,
+  numero_documento VARCHAR(50) NOT NULL,
+  payment_status VARCHAR(30) NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

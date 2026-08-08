@@ -1,0 +1,22 @@
+{
+	"_version": 9,
+	"preferences": {
+		"loadUserMemory": false,
+		"agentArchitectureVersion": 2
+	},
+	"recentFiles": [],
+	"assetPanel": {
+		"typeFilters": [],
+		"dateFilter": {
+			"kind": "all"
+		},
+		"sortOrder": "desc"
+	},
+	"timelinePanel": {
+		"openTimelineIds": [],
+		"activeTimelineId": null
+	},
+	"lastUsedModelParams": {},
+	"pinnedSessionIds": [],
+	"hiddenSessionIds": []
+}
